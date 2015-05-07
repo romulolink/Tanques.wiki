@@ -8,7 +8,7 @@
 1. Colisão
 
 ### Tanque 
-
+Hashset<Missil>
 Desenho, X, Y, DirecaoX, DirecaoY, angulo, raio, velocidade, estaAtivo, podeAtirar, destruido
 
 ### Missil 
@@ -17,6 +17,14 @@ Desenho, X, Y, DirecaoX, DirecaoY, angulo, raio, velocidade, visivel
 
 X, Y, DirecaoX, DirecaoY, angulo, 
 ### Arena 
+
+Responsável pelo Game Looping Trabalha com os Tanques e Disparos tanto quanto das Colisões, Controle de Movimentação e Performance;
+
+**Atributos:**
+Hashset<Tanques>, Colisao, ExecutorService pool, Tanque t_player, w, h 
+
+
+
 
 
 ## Principios de Funcionamento
