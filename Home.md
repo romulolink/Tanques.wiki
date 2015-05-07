@@ -35,7 +35,10 @@ se a soma dos raios for menor que a hipotenusa houve colisão
 ### Desempenho 
 
 ExecutorService pool;
-pool.execute(new Thread());
+pool.execute(new Colisão());
+
+ExecutorService pool;
+pool.execute(new Metralhadora());
 
 ### Movimento 
 
@@ -51,7 +54,22 @@ velocidade + x e velocidade + y
 
 ### Tiro 
 
-a Classe Tanque possui um Hashset de Misseis que é alimentado a cada disparo e removido no termino do tiro;
+a Classe Tanque possui um Hashset de Misseis que é alimentado a cada disparo e removido quando chega nas extremidades da arena;
+
+
+### IA
+
+Cada tanqueBot se move aleatoramente respeitando as extremidades e se deslocando 30 passos em cada direção escolhida. Possui uma área de visibilidade que ao detectar uma entrada nessa área eles viram na direção do tanque e atiram.
+
+**Passos:**  
+
+1. Se deslocar aleatoriamente
+1. Dar 30 passos em cada direção
+1. Respeitar as extremidades
+1. Virar para a direção do tanque
+1. Atirar
+
+
 
 
 
