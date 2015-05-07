@@ -64,6 +64,11 @@ velocidade + x e velocidade + y
 
 a Classe Tanque possui um Hashset de Misseis que é alimentado a cada disparo e removido quando chega nas extremidades da arena;
 
+### Som
+
+
+### Animações
+
 
 ### IA
 
